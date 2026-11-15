@@ -44,7 +44,7 @@ const compList = competitions as Competition[];
             </div>
           </div>
         ) : (
-          compList.map((c) => {
+          compList.map((c, idx) => {
             const isWin =
               c.achievement &&
               /juara|winner|1st|2nd|3rd|gold|silver|bronze|best/i.test(
@@ -55,7 +55,7 @@ const compList = competitions as Competition[];
               : [];
 
             return (
-              <article class="row comp-item reveal">
+              <article class={`row comp-item reveal${idx >= 3 ? ' comp-item--extra' : ''}`} hidden={idx >= 3}>
                 <div class="comp-layout">
                   {/* Slide Gallery Dokumentasi (jika ada foto) */}
                   {photos.length > 0 && (
@@ -202,6 +202,19 @@ const compList = competitions as Competition[];
           })
         )
       }
+      {compList.length > 3 && (
+        <div class="comp-more">
+          <button
+            type="button"
+            class="btn"
+            data-comp-toggle
+            data-total={compList.length}
+            aria-expanded="false"
+          >
+            Lihat {compList.length - 3} kompetisi lainnya ({compList.length})
+          </button>
+        </div>
+      )}
     </div>
   </div>
 </section>
@@ -254,6 +267,24 @@ const compList = competitions as Competition[];
       { passive: true }
     );
   });
+
+  const compToggle = document.querySelector('[data-comp-toggle]') as HTMLButtonElement | null;
+  if (compToggle) {
+    const extras = Array.from(document.querySelectorAll('.comp-item--extra')) as HTMLElement[];
+    const total = compToggle.dataset.total || String(extras.length + 3);
+    compToggle.addEventListener('click', () => {
+      const expanded = compToggle.getAttribute('aria-expanded') === 'true';
+      extras.forEach((el) => {
+        el.hidden = expanded;
+        if (!expanded) el.classList.add('is-in');
+      });
+      compToggle.setAttribute('aria-expanded', String(!expanded));
+      const isEn = document.documentElement.dataset.lang === 'en';
+      compToggle.textContent = expanded
+        ? (isEn ? `Show ${extras.length} more competitions (${total})` : `Lihat ${extras.length} kompetisi lainnya (${total})`)
+        : (isEn ? 'Show less' : 'Tampilkan lebih sedikit');
+    });
+  }
 </script>
 
 <style>
@@ -390,19 +421,43 @@ const compList = competitions as Competition[];
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 8px;
   }
 
   .comp-slider__dot {
     appearance: none;
     border: none;
-    width: 7px;
-    height: 7px;
+    width: 9px;
+    height: 9px;
     border-radius: 999px;
     background: #CBD5E1;
     padding: 0;
     cursor: pointer;
     transition: all 0.25s var(--ease);
+  }
+
+  .comp-item[hidden] {
+    display: none;
+  }
+
+  .comp-more {
+    padding: 28px 24px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid var(--line);
+  }
+
+  @media (max-width: 640px) {
+    .comp-layout:has(.comp-slider) {
+      gap: 18px;
+    }
+    .comp-content {
+      gap: 14px;
+    }
+    .comp-badge {
+      padding: 6px 12px;
+      font-size: 11.5px;
+    }
   }
 
   .comp-slider__dot.is-active {

@@ -2,7 +2,7 @@
   {
     "title": "Spentaru Archive",
     "status": "Demo",
-    "desc": "Solusi dari masalah arsip arsip sekolah di SMP Negeri 1 Waru yang masih dikelola secara offline dan bertumpuk tumpuk (chaos) sehingga dibuatkan sistem sebuah web app yaitu spentaru archive system\n\nsaya di sini sebagai DevOps engineer + Backend engineer",
+    "desc": "Solusi digital untuk permasalahan pengelolaan arsip-arsip sekolah di SMP Negeri 1 Waru yang sebelumnya masih dikelola secara offline dan menumpuk, sehingga dibangun sistem berbasis web bernama Spentaru Archive System.\n\nBerperan sebagai DevOps Engineer & Backend Engineer.",
     "tags": [
       "Laravel"
     ],

@@ -1,16 +1,86 @@
 ---
 import Icon from './Icon.astro';
 import profile from '../data/profile.json';
-const links = [['About', '#about'], ['Journey', '#experience'], ['Education', '#education'], ['Works', '#works'], ['Competitions', '#competitions'], ['Skills', '#skills'], ['Gear', '#gear'], ['Contact', '#contact']];
+const links = [
+  ['About', '#about'],
+  ['Journey', '#experience'],
+  ['Works', '#works'],
+  ['Awards', '#competitions'],
+  ['Gear', '#gear'],
+];
 ---
 <header class="header">
-  <nav class="wrap">
-    <a href="#about" class="brand">{profile.brand}<span>_</span></a>
-    <div class="nav-links" data-spy>{links.map(([l, h]) => <a href={h}>{l}</a>)}<span class="nav-caret" aria-hidden="true">_</span></div>
-    <div class="nav-actions">
-      <a class="icon-btn" href={profile.social.github} target="_blank" rel="noopener" aria-label="GitHub"><Icon name="github" /></a>
-      <a class="icon-btn" href={profile.social.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" /></a>
-      <a class="resume" href={profile.resume} download>My Resume</a>
+  <div class="island" data-island>
+    <nav class="island__bar">
+      <a href="#about" class="brand">
+        <i class="brand__dot" aria-hidden="true"></i>
+        {profile.brand}<span>_</span>
+      </a>
+      <div class="nav-links" data-spy>
+        {links.map(([l, h]) => <a href={h}>{l}</a>)}
+        <span class="nav-caret" aria-hidden="true">_</span>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="lang-btn" data-i18n-toggle data-current-lang="id" aria-label="Ganti bahasa ke Inggris">
+          <span data-lang-opt="id" class="is-active">ID</span>
+          <span class="lang-btn__sep">/</span>
+          <span data-lang-opt="en">EN</span>
+        </button>
+        <a class="resume" href={profile.resume} download>Resume</a>
+        <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-nav" data-menu-btn>
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true" data-mobile-nav>
+      <div class="mobile-nav__wrap">
+        <div class="mobile-nav__inner">
+          {links.map(([l, h]) => <a href={h} tabindex="-1">{l}</a>)}
+        </div>
+        <div class="mobile-nav__social">
+          <a href={profile.social.github} target="_blank" rel="noopener" tabindex="-1"><Icon name="github" /> GitHub</a>
+          <a href={profile.social.linkedin} target="_blank" rel="noopener" tabindex="-1"><Icon name="linkedin" /> LinkedIn</a>
+        </div>
+      </div>
     </div>
-  </nav>
+  </div>
 </header>
+
+<script>
+  const island = document.querySelector('[data-island]') as HTMLElement | null;
+  const menuBtn = document.querySelector('[data-menu-btn]') as HTMLButtonElement | null;
+  const mobileNav = document.querySelector('[data-mobile-nav]') as HTMLElement | null;
+
+  if (menuBtn && mobileNav) {
+    const navAnchors = Array.from(mobileNav.querySelectorAll('a'));
+
+    const setOpen = (open: boolean) => {
+      menuBtn.setAttribute('aria-expanded', String(open));
+      mobileNav.setAttribute('aria-hidden', String(!open));
+      island?.classList.toggle('is-open', open);
+      navAnchors.forEach((a) => {
+        if (open) a.removeAttribute('tabindex');
+        else a.setAttribute('tabindex', '-1');
+      });
+    };
+
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      setOpen(!expanded);
+    });
+
+    navAnchors.forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+
+    document.addEventListener('click', (e) => {
+      if (island?.classList.contains('is-open') && !island.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') setOpen(false);
+    });
+  }
+</script>

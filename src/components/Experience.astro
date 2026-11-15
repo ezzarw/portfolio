@@ -14,7 +14,7 @@ const dur = (s: number[], e?: number[]) => {
     <div class="sec-head reveal">
       <span class="pill">My Journey</span>
       <h2>Work Experience</h2>
-      <p class="mono">1 years · 1 roles · 0 projects shipped</p>
+      <p class="mono">{jobs.length} {jobs.length === 1 ? 'role' : 'roles'} · Incoming Associate Software Engineer</p>
     </div>
     <div class="rails">
       {jobs.map((j: any) => (

@@ -44,17 +44,17 @@ const image = new URL(profile.ogImage, Astro.site).href;
       "@graph": [
         {
           "@type": "Person",
-          "@id": "https://ezzar.my.id/#person",
+          "@id": `${profile.site}/#person`,
           "name": profile.name,
           "alternateName": [profile.brand, "ezzarw", "Aliezzar"],
-          "url": "https://ezzar.my.id",
-          "image": "https://ezzar.my.id" + profile.avatar,
+          "url": profile.site,
+          "image": `${profile.site}${profile.avatar}`,
           "jobTitle": profile.roles,
           "description": profile.seo.description,
           "sameAs": [
             profile.social.github,
             profile.social.linkedin,
-            "https://ezzar.my.id"
+            profile.site
           ],
           "worksFor": {
             "@type": "Organization",
@@ -69,11 +69,11 @@ const image = new URL(profile.ogImage, Astro.site).href;
         },
         {
           "@type": "WebSite",
-          "@id": "https://ezzar.my.id/#website",
-          "url": "https://ezzar.my.id",
+          "@id": `${profile.site}/#website`,
+          "url": profile.site,
           "name": profile.name + " Portfolio",
           "publisher": {
-            "@id": "https://ezzar.my.id/#person"
+            "@id": `${profile.site}/#person`
           },
           "inLanguage": "id-ID"
         }
@@ -92,9 +92,56 @@ const image = new URL(profile.ogImage, Astro.site).href;
         setTimeout(done, h.classList.contains('loader-fast') ? 1500 : 4500);
       })();
     </script>
+    <script is:inline>
+      (function () {
+        var h = document.documentElement;
+        var saved = null;
+        try { saved = localStorage.getItem('lang'); } catch (e) {}
+        var lang = (saved === 'id' || saved === 'en') ? saved : h.dataset.edgeLang;
+        if (lang !== 'id' && lang !== 'en') {
+          var tz = '';
+          try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+          var navLang = (navigator.language || '').toLowerCase();
+          var isIdTz = tz === 'Asia/Jakarta' || tz === 'Asia/Makassar' || tz === 'Asia/Jayapura' || tz === 'Asia/Pontianak';
+          lang = (isIdTz || navLang.indexOf('id') === 0) ? 'id' : 'en';
+        }
+        h.lang = lang;
+        h.dataset.lang = lang;
+      })();
+    </script>
     <noscript><style>.reveal { opacity: 1; filter: none; transform: none; }</style></noscript>
   </head>
   <body>
     <slot />
+    <script>
+      import { applyLang, type Lang } from '../i18n/dict';
+
+      const initI18n = () => {
+        const current = (document.documentElement.dataset.lang === 'en' ? 'en' : 'id') as Lang;
+        if (current === 'en') {
+          applyLang('en');
+        } else {
+          document.querySelectorAll<HTMLButtonElement>('[data-i18n-toggle]').forEach((btn) => {
+            btn.dataset.currentLang = 'id';
+          });
+        }
+
+        document.querySelectorAll<HTMLButtonElement>('[data-i18n-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const next: Lang = document.documentElement.dataset.lang === 'en' ? 'id' : 'en';
+            try {
+              localStorage.setItem('lang', next);
+            } catch {}
+            applyLang(next);
+          });
+        });
+      };
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initI18n);
+      } else {
+        initI18n();
+      }
+    </script>
   </body>
 </html>

@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://ezzar.my.id/sitemap-index.xml
+Sitemap: https://ezzar.dev/sitemap.xml
 
