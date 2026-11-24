@@ -1,5 +1,27 @@
 [
   {
+    "title": "C.O.D.E challenge Capture the flag 2026",
+    "organizer": "Telkom University Surabaya",
+    "category": "Cyber Security",
+    "achievement": "Juara 1",
+    "level": "Nasional",
+    "date": "Juli - Oktober 2026",
+    "images": [
+      "/competitions/comp-mwlqqotv-1.webp",
+      "/competitions/comp-mwlqqovy-2.webp",
+      "/competitions/comp-mwlqqoxw-3.webp"
+    ],
+    "desc": [
+      "Capture the flag"
+    ],
+    "tags": [
+      "Cyber Security"
+    ],
+    "highlights": [],
+    "link": "",
+    "linkLabel": "https://drive.google.com/file/d/1p4TZSzU41Jpv3ESeZU78nHR1UL8LTxSY/view?usp=sharing"
+  },
+  {
     "title": "Steven Capture The Flag (SCTF) 2026",
     "organizer": "Darmajaya Cyber Security Club (DCSC)",
     "category": "Cyber Security",
