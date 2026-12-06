@@ -18,7 +18,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: #fff; color: var(--body); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #fff; color: var(--body); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 a { color: var(--teal-d); text-decoration: none; }
 a:hover { color: var(--teal); }
 img { max-width: 100%; }
@@ -291,8 +291,8 @@ section.block { border-bottom: 1px solid var(--line); }
   .proj-bar h3 { font-size: 22px; gap: 10px 12px; flex-wrap: wrap; }
   .proj-bar h3::before { height: 26px; }
   .proj-bar__rule { display: none; }
-  .seg { width: 100%; }
-  .seg button { flex: 1; text-align: center; padding: 8px 6px; font-size: 13px; }
+  .seg { width: 100%; flex-wrap: wrap; justify-content: center; border-radius: 16px; }
+  .seg button { flex: 0 1 auto; text-align: center; padding: 8px 10px; font-size: 13px; }
   .proj-grid { padding: 16px; gap: 16px; }
   .card--featured .card__body { padding: 22px; }
   .card--featured h4 { font-size: 22px; }
