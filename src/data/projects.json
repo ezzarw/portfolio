@@ -38,6 +38,7 @@
       "AI scheduler dan predictor dilengkapi 186 automated tests"
     ],
     "img": "stoodify",
+    "images": ["stoodify"],
     "live": "https://stoodify.vercel.app",
     "cta": "Visit Stoodify",
     "src": "https://github.com/Sekawan-Inkubasi/stoodify-backend",
@@ -103,6 +104,7 @@
       "Business rules terpusat dan digunakan bersama oleh UI serta test"
     ],
     "img": "gurumerata",
+    "images": ["gurumerata"],
     "live": "https://sevima-gurumerata.vercel.app",
     "cta": "Try live demo",
     "src": "https://github.com/ezzarw/sevima-gurumerata",
@@ -164,7 +166,8 @@
       "Tool domain-specific dan generic table/form extraction",
       "Dapat digunakan dari OpenCode, Claude Desktop, atau Cursor"
     ],
-    "img": "sigma-mcp-server",
+    "img": "sigma-mcp1",
+    "images": ["sigma-mcp1", "sigma-mcp2"],
     "live": "",
     "cta": "",
     "src": "https://github.com/ezzarw/sigma_mcp_server",
@@ -184,8 +187,9 @@
       "Materi dan contoh soal disusun untuk belajar mandiri",
       "Halaman materi statis dengan interaksi lokal tanpa API"
     ],
-    "img": "bidang-matematika",
-    "live": "",
+    "img": "mtk-ezzar-dev",
+    "images": ["mtk-ezzar-dev"],
+    "live": "https://mtk.ezzar.dev",
     "cta": "",
     "src": "https://github.com/ezzarw/bidang-matematika",
     "category": "Education"
