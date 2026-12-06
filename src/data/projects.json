@@ -12,5 +12,101 @@
     "cta": "",
     "src": "",
     "category": "Web App"
+  },
+  {
+    "title": "Stoodify - AI Study Assistant",
+    "status": "Team project",
+    "desc": "Platform belajar lintas web, Android, Go backend, dan layanan AI. Saya berkontribusi pada backend Go, integrasi API, reliability/security fixes, serta workflow container dan deployment. Fitur AI mencakup study scheduling, priority scoring, dan prediksi materi dengan fallback deterministik.",
+    "tags": [
+      "Go",
+      "Gin",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "React Native",
+      "CI/CD"
+    ],
+    "wins": [
+      "Backend Go dengan deployment container ke production",
+      "AI scheduler dan predictor dilengkapi 186 automated tests"
+    ],
+    "img": "stoodify",
+    "images": [
+      "stoodify"
+    ],
+    "live": "https://stoodify.vercel.app",
+    "cta": "Visit Stoodify",
+    "src": "https://github.com/Sekawan-Inkubasi/stoodify-backend",
+    "category": "Team Project"
+  },
+  {
+    "title": "GuruMerata",
+    "status": "Hackathon project",
+    "desc": "Decision-support platform untuk membantu dinas pendidikan memetakan distribusi guru dan mensimulasikan mutasi sebelum keputusan diambil. Aturan domain terpusat menghitung kebutuhan mapel, jam mengajar, dampak pada sekolah asal, dan kelayakan TPG.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "Domain modeling",
+      "Testing"
+    ],
+    "wins": [
+      "Simulator mutasi dengan dampak yang dapat ditinjau sebelum persetujuan",
+      "Business rules terpusat dan digunakan bersama oleh UI serta test"
+    ],
+    "img": "gurumerata",
+    "images": [
+      "gurumerata"
+    ],
+    "live": "https://sevima-gurumerata.vercel.app",
+    "cta": "Try live demo",
+    "src": "https://github.com/ezzarw/sevima-gurumerata",
+    "category": "Web App"
+  },
+  {
+    "title": "SIGMA MCP Server",
+    "status": "Open source",
+    "desc": "MCP server berbasis Go yang menghubungkan AI coding assistant ke portal SIGMA melalui sesi terautentikasi, menyediakan tool untuk dashboard, perizinan, prestasi, pelanggaran, magang, serta parsing tabel dan form.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "KaTeX",
+      "Education"
+    ],
+    "wins": [
+      "Tool domain-specific dan generic table/form extraction",
+      "Dapat digunakan dari OpenCode, Claude Desktop, atau Cursor"
+    ],
+    "img": "sigma-mcp1",
+    "images": [
+      "sigma-mcp1",
+      "sigma-mcp2"
+    ],
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/sigma_mcp_server",
+    "category": "Developer Tools"
+  },
+  {
+    "title": "Bidang Matematika",
+    "status": "Live",
+    "desc": "Situs belajar matematika SMA berbahasa Indonesia dengan penjelasan bertahap, latihan, ringkasan rumus, dan widget interaktif untuk regresi, transformasi fungsi, serta peluang. Rumus KaTeX dirender di server.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "KaTeX",
+      "教育"
+    ],
+    "wins": [
+      "Materi dan contoh soal disusun untuk belajar mandiri",
+      "Halaman materi statis dengan interaksi lokal tanpa API"
+    ],
+    "img": "mtk-ezzar-dev",
+    "images": [
+      "mtk-ezzar-dev"
+    ],
+    "live": "https://mtk.ezzar.dev",
+    "cta": "",
+    "src": "https://github.com/ezzarw/bidang-matematika",
+    "category": "Education"
   }
 ]
