@@ -1,16 +1,213 @@
 [
   {
-    "title": "Spentaru Archive",
-    "status": "Demo",
-    "desc": "Solusi digital untuk permasalahan pengelolaan arsip-arsip sekolah di SMP Negeri 1 Waru yang sebelumnya masih dikelola secara offline dan menumpuk, sehingga dibangun sistem berbasis web bernama Spentaru Archive System.\n\nBerperan sebagai DevOps Engineer & Backend Engineer.",
+    "title": "OpenCode Swarm",
+    "status": "Active development",
+    "desc": "Plugin orkestrasi multi-agent untuk OpenCode dengan worker runtime independen, komunikasi blackboard, scheduler berbasis dependency, file quarantine, serta isolasi Git worktree. Saya merancang dan mengembangkan engine, tooling, dan antarmuka TUI/Desktop.",
     "tags": [
-      "Laravel"
+      "TypeScript",
+      "Multi-agent systems",
+      "OpenCode",
+      "Git worktrees",
+      "TUI"
     ],
-    "wins": [],
-    "img": "spentaru-archive",
+    "wins": [
+      "Worker terisolasi dan scheduler deterministik",
+      "Plugin menyediakan antarmuka terminal dan desktop"
+    ],
+    "img": "opencode-swarm",
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/opencode_swarm",
+    "category": "Developer Tools"
+  },
+  {
+    "title": "Stoodify - AI Study Assistant",
+    "status": "Team project",
+    "desc": "Platform belajar lintas web, Android, Go backend, dan layanan AI. Saya berkontribusi pada backend Go, integrasi API, reliability/security fixes, serta workflow container dan deployment. Fitur AI mencakup study scheduling, priority scoring, dan prediksi materi dengan fallback deterministik.",
+    "tags": [
+      "Go",
+      "Gin",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "React Native",
+      "CI/CD"
+    ],
+    "wins": [
+      "Backend Go dengan deployment container ke production",
+      "AI scheduler dan predictor dilengkapi 186 automated tests"
+    ],
+    "img": "stoodify",
+    "live": "https://stoodify.vercel.app",
+    "cta": "Visit Stoodify",
+    "src": "https://github.com/Sekawan-Inkubasi/stoodify-backend",
+    "category": "Team Project"
+  },
+  {
+    "title": "Smart Waste Sorter",
+    "status": "Private source",
+    "desc": "Backend sistem pemilah sampah berbasis IoT yang menggabungkan inferensi YOLOv8 lokal, ESP32-CAM, kontrol servo, telemetry, dan PostgreSQL async. Saya membangun service FastAPI, pipeline klasifikasi, serta mode simulasi/manual untuk pengujian perangkat.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "YOLOv8",
+      "ESP32-CAM",
+      "PostgreSQL",
+      "IoT"
+    ],
+    "wins": [
+      "Computer vision lokal tanpa ketergantungan inference API eksternal",
+      "Satu pipeline menghubungkan deteksi, aktuator, dan pencatatan data"
+    ],
+    "img": "smart-waste-sorter",
     "live": "",
     "cta": "",
     "src": "",
+    "category": "AI & IoT"
+  },
+  {
+    "title": "Spentaru Archive System",
+    "status": "Team project",
+    "desc": "Sistem pengelolaan arsip digital dan fisik untuk SMP Negeri 1 Waru. Kontribusi utama saya ada pada backend Laravel dan layanan AI: API arsip, logika kapasitas/lokasi penyimpanan, pencarian, OCR, ekstraksi teks, vector search, serta integrasi chatbot.",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "Python",
+      "Flask",
+      "MySQL",
+      "Redis",
+      "OCR"
+    ],
+    "wins": [
+      "100 kontribusi pada repository backend dan 29 pada AI service",
+      "Arsitektur terpisah untuk frontend, backend, AI, dan deployment"
+    ],
+    "img": "spentaru-archive",
+    "live": "https://spentaru-archive-frontend.vercel.app",
+    "cta": "Visit application",
+    "src": "https://github.com/spentaru-archive-team/spentaru-archive-backend",
+    "category": "Team Project"
+  },
+  {
+    "title": "GuruMerata",
+    "status": "Hackathon project",
+    "desc": "Decision-support platform untuk membantu dinas pendidikan memetakan distribusi guru dan mensimulasikan mutasi sebelum keputusan diambil. Aturan domain terpusat menghitung kebutuhan mapel, jam mengajar, dampak pada sekolah asal, dan kelayakan TPG.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "Domain modeling",
+      "Testing"
+    ],
+    "wins": [
+      "Simulator mutasi dengan dampak yang dapat ditinjau sebelum persetujuan",
+      "Business rules terpusat dan digunakan bersama oleh UI serta test"
+    ],
+    "img": "gurumerata",
+    "live": "https://sevima-gurumerata.vercel.app",
+    "cta": "Try live demo",
+    "src": "https://github.com/ezzarw/sevima-gurumerata",
+    "category": "Web App"
+  },
+  {
+    "title": "Hermes Swarm",
+    "status": "Open source",
+    "desc": "Plugin multi-agent untuk Hermes Agent dengan independent worker runtime, blackboard, AST-based wave pre-scheduler, file quarantine, safe worktree landing, CLI TUI, dan panel Hermes Desktop. Ditampilkan sebagai evolusi arsitektur swarm pada platform agent yang berbeda.",
+    "tags": [
+      "Python",
+      "Multi-agent systems",
+      "Hermes Agent",
+      "TUI",
+      "Git worktrees"
+    ],
+    "wins": [
+      "Orkestrasi worker dengan kontrol akses file dan proses land yang aman",
+      "Telemetri worker, deteksi quota freeze, dan antarmuka CLI/Desktop"
+    ],
+    "img": "hermes-swarm",
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/hermes_swarm",
+    "category": "Developer Tools"
+  },
+  {
+    "title": "Neuroom",
+    "status": "Full-stack project",
+    "desc": "Platform manajemen waktu belajar yang menggabungkan Pomodoro, smart notes, AI summarization, dan dashboard aktivitas realtime. Dibangun dengan Laravel, Redis, Reverb/WebSockets, serta stateful API.",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "Redis",
+      "WebSockets",
+      "Gemini AI"
+    ],
+    "wins": [
+      "Realtime activity dashboard dan Pomodoro state",
+      "Pemisahan business logic ke service layer"
+    ],
+    "img": "neuroom",
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/neuroom",
+    "category": "Web App"
+  },
+  {
+    "title": "SIGMA MCP Server",
+    "status": "Open source",
+    "desc": "MCP server berbasis Go yang menghubungkan AI coding assistant ke portal SIGMA melalui sesi terautentikasi, menyediakan tool untuk dashboard, perizinan, prestasi, pelanggaran, magang, serta parsing tabel dan form.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "KaTeX",
+      "Education"
+    ],
+    "wins": [
+      "Tool domain-specific dan generic table/form extraction",
+      "Dapat digunakan dari OpenCode, Claude Desktop, atau Cursor"
+    ],
+    "img": "sigma-mcp-server",
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/sigma_mcp_server",
+    "category": "Developer Tools"
+  },
+  {
+    "title": "Bidang Matematika",
+    "status": "Live",
+    "desc": "Situs belajar matematika SMA berbahasa Indonesia dengan penjelasan bertahap, latihan, ringkasan rumus, dan widget interaktif untuk regresi, transformasi fungsi, serta peluang. Rumus KaTeX dirender di server.",
+    "tags": [
+      "TypeScript",
+      "Next.js",
+      "KaTeX",
+      "教育"
+    ],
+    "wins": [
+      "Materi dan contoh soal disusun untuk belajar mandiri",
+      "Halaman materi statis dengan interaksi lokal tanpa API"
+    ],
+    "img": "bidang-matematika",
+    "live": "",
+    "cta": "",
+    "src": "https://github.com/ezzarw/bidang-matematika",
+    "category": "Education"
+  },
+  {
+    "title": "PocketMarks",
+    "status": "Live",
+    "desc": "Bookmark manager yang memberi pengguna pilihan menyimpan data lokal atau menghubungkan cloud database, dengan folder bertingkat, pencarian, tagging, statistik, dan pengelolaan drag-and-drop.",
+    "tags": [
+      "TypeScript",
+      "Full-stack",
+      "PostgreSQL",
+      "PaaS"
+    ],
+    "wins": [
+      "Pilihan local-first atau cloud deployment",
+      "Organisasi bookmark multi-select dan drag-and-drop"
+    ],
+    "img": "pocketmarks",
+    "live": "https://pocket-marks-phi.vercel.app",
+    "cta": "Try live demo",
+    "src": "https://github.com/ezzarw/PocketMarks-PaaS",
     "category": "Web App"
   }
 ]

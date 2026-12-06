@@ -1,17 +1,17 @@
 {
   "name": "Aliezzar Wijaya",
   "brand": "ezzar",
-  "site": "https://ezzar.dev",
+  "site": "https://ezzar.my.id",
   "seo": {
-    "title": "Aliezzar Wijaya — Software Engineer, DevOps & DevSecOps",
-    "description": "Portofolio resmi Aliezzar Wijaya — Software Engineer, DevOps, dan DevSecOps. Berpengalaman dalam arsitektur backend, containerization, dan kompetisi keamanan siber (CTF)."
+    "title": "Aliezzar Wijaya — Backend, AI Tooling & Cloud Engineer",
+    "description": "Portofolio Aliezzar Wijaya: membangun backend Go dan Python, AI developer tooling, sistem IoT, serta infrastruktur cloud dan DevOps."
   },
   "ogImage": "/assets/sample/og-image.png",
   "favicon": "/assets/favicon.webp",
   "footerNote": "dibuat dengan Astro",
   "credit": {
-    "text": "Template by Haris Wahyudi",
-    "url": "https://www.haris.my.id"
+    "text": "Aliezzar Wijaya",
+    "url": "https://github.com/ezzarw"
   },
   "careerStart": 2024,
   "roles": [
@@ -19,9 +19,9 @@
     "DevOps Engineer",
     "DevSecOps Engineer"
   ],
-  "bio": "Mengawali langkah di dunia rekayasa perangkat lunak dengan fokus pada pengembangan kode yang efisien, otomatisasi alur kerja (DevOps), serta integrasi keamanan sejak dini (DevSecOps) untuk membangun sistem yang andal dan aman.",
+  "bio": "Saya membangun sistem backend, AI developer tooling, dan layanan cloud yang menyelesaikan masalah nyata—mulai dari orkestrasi multi-agent dan API Go hingga computer vision untuk perangkat IoT.",
   "description": "tahun mendalami rekayasa perangkat lunak dan infrastruktur modern.",
-  "tagline": "Membangun sistem yang efisien, terotomatisasi, dan aman sejak baris kode pertama.",
+  "tagline": "Backend · AI Tooling · Cloud & DevOps",
   "avatar": "/assets/avatar.webp",
   "resume": "/cv/Aliezzar Wijaya CV ATS.pdf",
   "social": {
@@ -30,7 +30,7 @@
   },
   "stats": {
     "competitions": 5,
-    "projects": 0,
+    "projects": 9,
     "labsOrCerts": 20
   },
   "companies": [

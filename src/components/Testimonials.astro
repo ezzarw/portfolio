@@ -1,17 +1,19 @@
 ---
 import Icon from './Icon.astro';
 import testimonials from '../data/testimonials.json';
+interface Testimonial { name: string; headline: string; relation: string; date: string; source: string; linkedin: string; avatar: string; quote: string }
+const entries = testimonials as Testimonial[];
 const fmt = (d: string) => d ? new Date(d + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '';
 ---
-<section class="block">
+{entries.length > 0 && <section class="block">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="pill">Testimonials</span>
       <h2>What People Say</h2>
-      <p class="mono">{testimonials.length} recommendations from colleagues, mentors &amp; clients</p>
+      <p class="mono">{entries.length} recommendations from colleagues, mentors &amp; clients</p>
     </div>
     <div class="rails quotes">
-      {testimonials.map((t) => {
+      {entries.map((t) => {
         const long = t.quote.length > 320;
         return (
           <figure class={`quote reveal${long ? ' is-long' : ''}`}>
@@ -32,4 +34,4 @@ const fmt = (d: string) => d ? new Date(d + 'T00:00:00').toLocaleDateString('en-
       })}
     </div>
   </div>
-</section>
+</section>}

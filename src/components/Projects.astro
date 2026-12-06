@@ -32,6 +32,7 @@ const liveLabel = (url: string) =>
     : url.includes('apps.apple.com')
       ? 'Download on the App Store'
       : 'Visit live site';
+const hasProjectImage = (img: string) => ['spentaru-archive'].includes(img);
 ---
 
 <section id="works" class="block" data-projects data-limit={LIMIT}>
@@ -86,7 +87,7 @@ const liveLabel = (url: string) =>
               <div class="card__visual">
                 <div class="card__frame card__frame--bare">
                   <img
-                    src={`${profile.projectCdn}${p.img}.webp`}
+                    src={hasProjectImage(p.img) ? `${profile.projectCdn}${p.img}.webp` : '/projects/project-placeholder.svg'}
                     alt={p.title}
                     width="800"
                     height="500"

@@ -1,10 +1,10 @@
 # Astro Developer Portfolio
 
-![Portfolio preview with sample data](docs/preview.webp)
+![Aliezzar Wijaya developer portfolio](docs/preview.webp)
 
 A fast, static developer portfolio built with [Astro](https://astro.build). No client framework: the only JavaScript is a few KB of vanilla JS for project filters, count-up numbers, the nav caret, and "read more".
 
-This branch ships with **sample data** for a fictional developer, Alex Rivera. See it running with real content at **[haris.my.id](https://www.haris.my.id)**.
+Personal portfolio for **Aliezzar Wijaya**, focused on backend engineering, AI developer tooling, cloud/DevOps, and selected team projects. Portfolio content lives in `src/data/`.
 
 ## Run locally
 
@@ -19,12 +19,13 @@ npm run check    # type-check .astro files
 
 `dist/` can be deployed to any static host (Vercel, Netlify, Cloudflare Pages, Firebase Hosting).
 
-## Make it yours
+## Content and assets
 
-1. Edit the JSON files in `src/data/` (table below). Start with `profile.json`: it sets your name, brand, site URL, SEO title, and social links.
-2. Replace the sample images in `public/assets/sample/`, `public/assets/logos/`, and `public/projects/`, and put your résumé in `public/cv/`. Use new file names rather than overwriting, because `/assets/` files may be served with long-lived cache headers.
-3. Please keep the footer credit (`credit` in `profile.json`) linking back to [haris.my.id](https://www.haris.my.id).
-4. Run `npm run build` and deploy `dist/`.
+1. `profile.json` contains the name, site URL, SEO metadata, bio, social links, and hero statistics.
+2. `projects.json` contains project descriptions, contribution context, tags, repository links, and live demos.
+3. `skills.json`, `jobs.json`, `education.json`, and `competitions.json` contain the remaining portfolio content.
+4. Add project screenshots under `public/projects/` using the matching `<img>.webp` filename from `projects.json`.
+5. Run `npm run build` and deploy `dist/`.
 
 | File | What it holds |
 |---|---|
@@ -59,15 +60,8 @@ Everything is self-hosted from `public/`; the page makes no requests to other do
 - The loader shows once per session (sessionStorage).
 - `prefers-reduced-motion` turns off the loader, orbit, marquee, and reveal animations.
 
-## Branches
-
-- `main`: the code with sample data. Fork or clone this one.
-- `personal`: my own site content, deployed to haris.my.id. Code changes land on `main` first and are merged into `personal`.
-
 ## License
 
 The source code and the sample content on `main` are released under the [MIT License](LICENSE).
-
-The content on the `personal` branch (text, photos, résumé, project screenshots, testimonials, and client logos) is **not** covered by the MIT License and remains © Haris Wahyudi, all rights reserved. Please don't republish it.
 
 Technology logos in `public/techstack/` are trademarks of their respective owners. The fonts in `public/fonts/` are licensed under the SIL Open Font License.

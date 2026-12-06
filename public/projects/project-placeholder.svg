@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#0F172A"/>
+  <path d="M0 380 210 210l124 104 156-168 310 260v94H0z" fill="#123C46"/>
+  <circle cx="620" cy="120" r="48" fill="#5EEAD4" fill-opacity=".85"/>
+  <path d="M80 400h640" stroke="#5EEAD4" stroke-opacity=".4" stroke-width="2"/>
+  <text x="80" y="445" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">PROJECT SHOWCASE</text>
+</svg>
